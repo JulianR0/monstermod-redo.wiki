@@ -68,7 +68,7 @@ The easiest way to fix this is to get rid of this old library and use the one pr
 
 ## No access to HLDS root folder?
 
-If you can't access the install folder of your HLDS server, that is, the folder where the `hlds_run` script is, then you'll have to compile MonsterMod under a VERY OLD g++ version, and that version is **4.8**.
+If you can't access the install folder of your HLDS server, that is, the folder where the `hlds_linux` executable is, then you'll have to compile MonsterMod under a VERY OLD g++ version, and that version is **4.8**.
 
 It is highly unlikely that such old version is available in your package manager. So you'll have to snatch an older linux distribution containing it, and do the compilation there. Easier said than done in certain scenarios, so a separate page dedicated to this process is available ~HERE~ (work in progress).
 
