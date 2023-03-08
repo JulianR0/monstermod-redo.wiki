@@ -5,7 +5,7 @@
 - You must have access to `sudo`, or access to the `root` account. This is only needed to install the dependencies.
 
 - You must have access to the root folder of your HLDS install.
-  - If you do not have access to this folder, you are forced to compile under g++ 4.8. See [No access to HLDS root folder?](#no-access-to-hlds-root-folder).
+  - If you do not have access to this folder, you are forced to compile under g++ 4.8. The compiled binaries in the [Releases](https://github.com/JulianR0/monstermod-redo/releases) section are built under this version to help you avoid this headache, but if you must compile it yourself: See [No access to HLDS root folder?](#no-access-to-hlds-root-folder).
 
 ## Dependencies
 
