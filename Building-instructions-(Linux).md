@@ -72,3 +72,6 @@ If you can't access the install folder of your HLDS server, that is, the folder 
 
 It is highly unlikely that such old version is available in your package manager. So you'll have to snatch an older linux distribution containing it, and do the compilation there. Easier said than done in certain scenarios, so a separate page dedicated to this process is available here: [Building for GCC 4.8](https://github.com/JulianR0/monstermod-redo/wiki/Building-for-GCC-4.8)
 
+## Clean & Rebuild
+
+If you are making changes to the code, you can just compile again with no issues. But in rare occassions, not all changes will take effect. If this happens to you, just run `make clean` then `make` again, and it should be good.
