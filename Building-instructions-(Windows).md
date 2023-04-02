@@ -22,7 +22,11 @@ As a reminder, **make sure you install the Windows XP toolset!** You might find 
 
 ## Building
 
-Clone the repository, and in Visual Studio, open the solution file `monster_mm.sln` located in the `src/dlls` folder.
+Clone the repository.
+
+It is **HIGHLY** recommended that you compile from the latest commit of the tier4 branch, as it contains the latest bugfixes and features.
+
+Now, in Visual Studio, open the solution file `monster_mm.sln` located in the `src/dlls` folder.
 
 Set the active configuration to `Release`.
 
