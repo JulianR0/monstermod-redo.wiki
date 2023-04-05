@@ -36,11 +36,11 @@ If using Visual Studio 2015 or older, open the `monster_mm project` properties a
 
 VS Version|Toolset
 ----------|-------
-2017      |v141_xp or v140_xp
-2015      |v130_xp
+2017      |v141_xp
+2015      |v140_xp
 2013      |v120_xp
 2012      |v110_xp
-2010      |v100 or v90
+2010      |v100
 
 Build the project.
 
