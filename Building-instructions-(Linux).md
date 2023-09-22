@@ -36,12 +36,11 @@ Once we got all packages installed, we can proceed to clone the repository and t
 ```
 git clone https://github.com/JulianR0/monstermod-redo.git
 cd monstermod-redo
-git checkout tier4
 cd src/dlls
 make
 ```
 
-It is **HIGHLY** recommended that you compile from the latest commit of the tier4 branch, as it contains the latest bugfixes and features. That's why `git checkout tier4` is there.
+This will clone and compile the latest stable version. If you want to take an early look at the newest development work, do `git checkout tier5` **after** `cd monstermod-redo` then proceed to compile as normal.
 
 Assuming no errors, the compiled binary will be in the src/dlls folder under the name of `monster_mm_i386.so`.
 
