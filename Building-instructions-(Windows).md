@@ -4,43 +4,21 @@
 
 ## Select a compiler
 
-To compile MonsterMod on Windows, you'll need Visual Studio. You can use any of the following versions:
+To compile MonsterMod on Windows, you'll need Visual Studio. The **MINIMUM** version that can open the solution file is **Visual Studio 2010**. You can use your preferred version, including newer installs such as Visual Studio 2019. VS2022 should work as well, but it hasn't been tested.
 
-- Visual Studio 2010
-- Visual Studio 2012
-- Visual Studio 2013
-- Visual Studio 2015
-- Visual Studio 2017
+Visual Studio 2008 and older (you can go all the way back to Visual C++ 6.0) can also be used to compile a working binary if you need to use an older program, but these old versions cannot open the repository's solution file. Only use these versions if you are willing to recreate the solution file from scratch.
 
-**DO NOT** use Visual Studio 2019 or 2022, as they do not contain the Windows XP toolset, necessary to make MonsterMod work on HLDS.
-
-Visual Studio 2008 and older (you can go all the way back to Visual C++ 6.0) can also be used to compile a working binary, but these old versions cannot open the repository's solution file. Only use these versions if you are willing to recreate the solution file from scratch.
-
-Download links cannot be provided as Microsoft removed the community versions of Visual Studio 2015 and 2017 from their websites. You must acquire it on our own.
-
-As a reminder, **make sure you install the Windows XP toolset!** You might find it under the name of `Windows XP support for C++`. This is needed during the compilation process.
+Download and install Visual Studio if you haven't already, then come back here. You need the C++ development tools.
 
 ## Building
 
 Clone the repository.
 
-It is **HIGHLY** recommended that you compile from the latest commit of the tier4 branch, as it contains the latest bugfixes and features.
+We will compile the latest stable version. If you want to take an early look at the newest development work, clone the `tier5` branch.
 
-Now, in Visual Studio, open the solution file `monster_mm.sln` located in the `src/dlls` folder.
+In Visual Studio, open the solution file `monster_mm.sln` located in the `src/dlls` folder.
 
-Set the active configuration to `Release`.
-
-If using Visual Studio 2015 or older, open the `monster_mm project` properties and select the appropriate `Platform Toolset` for all configurations. (use 2015 compilers if you are using VS2015, etc.) **Usage of the Windows XP toolset is mandatory.**
-
-**Quick Reference**
-
-VS Version|Toolset
-----------|-------
-2017      |v141_xp
-2015      |v140_xp
-2013      |v120_xp
-2012      |v110_xp
-2010      |v100
+Set the active configuration to `Release`, then `Build` the project.
 
 Build the project.
 
